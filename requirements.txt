@@ -1,0 +1,6 @@
+flask
+requests
+beautifulsoup4
+psd-tools
+pillow
+arabic-reshaper
